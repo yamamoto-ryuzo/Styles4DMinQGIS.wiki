@@ -8,6 +8,7 @@ DM　とは，日本における公共測量の計画機関において作成さ
 参考したサイト：<br>
 　[地理院の作業規程の準則](https://psgsv2.gsi.go.jp/koukyou/jyunsoku/index.html)<br>
 スタイル作成に利用したコード：<br>
-　[地理院の作業規程の準則（公共測量標準図式）](https://psgsv2.gsi.go.jp/koukyou/jyunsoku/pdf/r2/r2_junsoku_furoku7_0609.pdf)
+　[地理院の作業規程の準則（公共測量標準図式）](https://psgsv2.gsi.go.jp/koukyou/jyunsoku/pdf/r2/r2_junsoku_furoku7_0609.pdf)<br>
+　**資料の分類コード4桁をQGISスタイル・シンボルの値に利用**
 　
 
